@@ -30,13 +30,11 @@ export const site = {
 } as const;
 
 /**
- * Current admissions intake year. School intake planning rolls over in
- * September (Term 3) when the following year's admissions open — e.g. from
- * September 2026 the displayed intake is 2027.
+ * Current admissions intake year (client-directed: display 2027).
+ * Pinned explicitly so the site advertises the 2027 intake consistently
+ * regardless of the serving date or stale popup/seed copy.
  */
-const now = new Date();
-export const intakeYear =
-  now.getMonth() >= 8 ? now.getFullYear() + 1 : now.getFullYear();
+export const intakeYear = 2027;
 
 export type SocialLink = {
   label: string;

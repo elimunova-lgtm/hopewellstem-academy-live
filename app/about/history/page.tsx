@@ -25,7 +25,7 @@ const blocks = [
   {
     title: "Community Impact",
     image: images.history[2],
-    text: "Our influence extends beyond campus through outreach programs, partnerships and community engagement. We collaborate with local businesses, universities and non-profit organisations to give students real-world experiences and contribute to the broader community.",
+    text: "Our influence extends beyond school through outreach programs, partnerships and community engagement. We collaborate with local businesses, universities and non-profit organisations to give students real-world experiences and contribute to the broader community.",
   },
 ];
 

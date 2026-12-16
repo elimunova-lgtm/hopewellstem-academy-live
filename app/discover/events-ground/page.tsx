@@ -28,7 +28,7 @@ export default function EventsGroundPage() {
         crumbs={[{ label: "Home", href: "/" }, { label: "Discover", href: "/discover" }, { label: "Events Ground" }]}
       />
       <IntroSplit
-        eyebrow="Our Campus"
+        eyebrow="Our School"
         title="A Space for Every Occasion"
         image={heroes.discoverEventsGround}
         paragraphs={[

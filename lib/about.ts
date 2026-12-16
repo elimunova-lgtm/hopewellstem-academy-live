@@ -35,7 +35,7 @@ export const coreValues: IconCardData[] = [
     icon: "FaSeedling",
     title: "Sustainability",
     description:
-      "We instil a deep commitment to environmental stewardship, with our campus serving as a living laboratory for sustainable practices.",
+      "We instil a deep commitment to environmental stewardship, with our school serving as a living laboratory for sustainable practices.",
   },
 ];
 

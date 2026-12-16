@@ -4,7 +4,7 @@ import Reveal from "@/components/Reveal";
 const cares = [
   {
     icon: FaShieldAlt,
-    title: "Safeguarded Campus",
+    title: "Safeguarded School",
     text: "Secure grounds, strict visitor protocols and staff trained in child protection.",
   },
   {

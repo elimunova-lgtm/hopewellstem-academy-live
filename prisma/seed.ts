@@ -64,9 +64,9 @@ async function main() {
     await prisma.homePopup.createMany({
       data: [
         {
-          title: "2026 Admissions Now Open",
+          title: "2027 Admissions Now Open",
           message:
-            "Applications for the 2026 academic year are now open. Enrol your child in a future-ready STEM education at Hopewell STEM Academy.",
+            "Applications for the 2027 academic year are now open. Enrol your child in a future-ready STEM education at Hopewell STEM Academy.",
           buttonLabel: "Contact us",
           buttonHref: "/contact",
           published: true,
@@ -75,7 +75,7 @@ async function main() {
         {
           title: "Join Our Open Day",
           message:
-            "Visit our campus, meet our teachers, and explore our STEM labs and innovation spaces.",
+            "Visit our school, meet our teachers, and explore our STEM labs and innovation spaces.",
           buttonLabel: "Learn more",
           buttonHref: "/get-involved",
           published: true,

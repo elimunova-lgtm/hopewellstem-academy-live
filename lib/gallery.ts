@@ -14,7 +14,7 @@ export const galleryCategories: GalleryCategory[] = [
   { id: "outdoor",   label: "Outdoor" },
   { id: "events",    label: "Events" },
   { id: "academics", label: "Academics" },
-  { id: "discover",  label: "Campus Life" },
+  { id: "discover",  label: "School Life" },
 ];
 
 export type GalleryItem = {

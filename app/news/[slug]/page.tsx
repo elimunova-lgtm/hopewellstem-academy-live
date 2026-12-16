@@ -162,7 +162,7 @@ export default async function NewsArticlePage({ params }: PageProps) {
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-white/85">
               Enrol your child at one of the best STEM schools in Nakuru, Kenya.
-              Book an admissions call or a campus visit today.
+              Book an admissions call or a school visit today.
             </p>
             <div className="mt-5 flex flex-wrap gap-3">
               <Link href="/contact" className="btn-gold">

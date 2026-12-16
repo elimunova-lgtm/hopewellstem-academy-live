@@ -30,12 +30,22 @@ const schedule = [
   {
     time: "3:00 pm",
     title: "Clubs & Activities",
-    text: "From 3:00 to 4:00 pm pupils join Debate & Mjadala, Scouts & Environmental, the STEM club or our Swimming club.",
+    text: "Pupils join Debate & Mjadala, Scouts & Environmental, the STEM club or our Swimming club.",
+  },
+  {
+    time: "3:30 pm",
+    title: "Regular Dismissal",
+    text: "Regular school day ends here for pupils who are not staying for clubs or extended care.",
   },
   {
     time: "4:00 pm",
-    title: "Home Time & Supervised Transport",
-    text: "Safe, well-maintained buses take every child home under staff supervision.",
+    title: "Club Pickup",
+    text: "Pupils in clubs are picked up at 4:00 pm.",
+  },
+  {
+    time: "5:00 pm",
+    title: "Extended Care & Bus Departure",
+    text: "Extended care ends, and supervised buses depart for pupils using school transport.",
   },
 ];
 

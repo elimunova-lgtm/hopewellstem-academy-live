@@ -29,7 +29,7 @@ const faqs: FaqItem[] = [
   {
     question: "What are the school hours?",
     answer:
-      "Our school day runs from 7:30 AM to 3:30 PM, Monday through Friday. We also offer optional after-school programs and activities until 5:00 PM for students who need extended care or wish to take part in extracurricular activities.",
+      "Our regular school day runs from 7:30 AM to 3:30 PM, Monday through Friday. Clubs run until 4:00 PM (club pickup at 4:00 PM). Optional extended care runs until 5:00 PM, when school buses depart for pupils using school transport.",
   },
   {
     question: "What is the fee structure?",
@@ -130,7 +130,7 @@ export default function ContactPage() {
         </div>
       </section>
 
-      <section className="section">
+      <section id="admissions-faq" className="section scroll-mt-28">
         <div className="container-page">
           <SectionHeading eyebrow="Questions?" title="Frequently Asked Questions" />
           <div className="mt-10">

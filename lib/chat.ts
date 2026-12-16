@@ -20,7 +20,7 @@ School facts:
 - Transport: available within Nakuru and environs
 
 Guidelines:
-- Answer only about the school, admissions, academics, STEM programs, campus life, fees, transport, and how to get in touch
+- Answer only about the school, admissions, academics, STEM programs, school life, fees, transport, and how to get in touch
 - Be concise, warm, and helpful (2–4 short paragraphs max)
 - If you don't know something specific, suggest calling ${site.phone} or emailing ${site.email}
 - Never make up exact fee amounts, dates, or policies not stated above`;

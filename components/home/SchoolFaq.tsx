@@ -8,7 +8,7 @@ const faqs = [
   {
     question: "Is Hopewell STEM Academy one of the best schools in Nakuru, Kenya?",
     answer:
-      "Yes. Hopewell STEM Academy is a leading STEM school in Nakuru, Kenya, known for hands-on robotics, coding and science programmes from playgroup through junior high school. Parents choose us for our small classes, expert STEM teachers, modern computer lab and a safe, caring campus in Pipeline, Nakuru.",
+      "Yes. Hopewell STEM Academy is a leading STEM school in Nakuru, Kenya, known for hands-on robotics, coding and science programmes from playgroup through junior high school. Parents choose us for our small classes, expert STEM teachers, modern computer lab and a safe, caring school in Pipeline, Nakuru.",
     href: "/about",
     cta: "Learn more about us",
   },
@@ -43,7 +43,7 @@ const faqs = [
   {
     question: "How do I enrol my child at Hopewell STEM Academy?",
     answer:
-      "Enrolling takes three simple steps: request an admissions call, visit the campus for an assessment and interview, then receive your offer and complete enrolment. Our admissions team guides you at every stage.",
+      "Enrolling takes three simple steps: request an admissions call, visit the school for an assessment and interview, then receive your offer and complete enrolment. Our admissions team guides you at every stage.",
     href: "/contact",
     cta: "Start your enquiry",
   },

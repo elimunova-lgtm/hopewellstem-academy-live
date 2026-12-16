@@ -20,9 +20,9 @@ const steps = [
   {
     icon: FaUsers,
     title: "Meet, Assess & Interview",
-    text: "A friendly campus visit and assessment help us place your child in the right class. Ask us anything along the way.",
+    text: "A friendly school visit and assessment help us place your child in the right class. Ask us anything along the way.",
     cta: "See how admissions work",
-    href: "/discover/fees-transport",
+    href: "/contact#admissions-faq",
   },
   {
     icon: FaFlagCheckered,

@@ -114,7 +114,7 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow="Beyond the Classroom"
             title="Our Community Impact"
-            intro="We believe knowledge carries responsibility. Our initiatives reach thousands of learners beyond our campus each year."
+            intro="We believe knowledge carries responsibility. Our initiatives reach thousands of learners beyond our school each year."
           />
           <div className="mx-auto mt-10 grid max-w-4xl grid-cols-1 gap-4 sm:grid-cols-2">
             {impact.map((item) => (
@@ -132,7 +132,7 @@ export default function AboutPage() {
       {/* Facilities */}
       <section className="section">
         <div className="container-page">
-          <SectionHeading eyebrow="Our Campus" title="World-Class Facilities" />
+          <SectionHeading eyebrow="Our School" title="World-Class Facilities" />
           <IconCardGrid items={facilities} />
         </div>
       </section>

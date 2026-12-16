@@ -6,7 +6,7 @@ import EnrollInquiryForm from "./EnrollInquiryForm";
 const benefits = [
   "Guided enrollment & interview scheduling",
   "Fee structure and transport information",
-  "Campus tour arrangements",
+  "School tour arrangements",
   "Financial aid guidance",
 ];
 

@@ -1,6 +1,6 @@
 import { intakeYear } from "@/lib/site";
 
-const message = `Applications for the ${intakeYear} academic year are now open!  •  Join our upcoming Open Day  •  Enrol now and give your child a future-ready STEM education.`;
+const message = `Applications for the ${intakeYear} academic year are now open!  •  Book a school visit  •  Enrol now and give your child a future-ready STEM education.`;
 
 export default function AnnouncementBar() {
   return (
